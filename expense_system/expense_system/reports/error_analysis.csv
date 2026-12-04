@@ -1,0 +1,38 @@
+description,amount,clean_desc,log_amount,day_of_week,month,merchant_freq,true_label,predicted_label,confidence
+sumup amazon,16.16,sumup amazon,2.8425810940598164,1,12,2.0,education,shopping,0.9471997069966077
+Sais,71.5,sais,4.283586561860629,1,4,0.0,food,education,0.38184006059924447
+amazon ref 21184,71.34,amazon ref,4.281377226523952,6,7,6.0,shopping,education,0.5145531412844525
+amzn ref 95401,47.43,amzn ref,3.880119456415138,4,7,2.0,education,shopping,0.5192538696227875
+Sumup Starbucs Ref 67235,7.85,sumup starbucs ref,2.180417459019838,0,3,0.0,food,entertainment,0.4841835744502258
+debit tesco ref 36794,55.49,debit tesco ref,4.034063631337171,6,8,0.0,shopping,food,0.9748514815082294
+POS MCDONLDS REF 28521,7.56,pos mcdonlds ref,2.1471001901536506,4,3,0.0,food,health,0.8257002423979906
+Sumup Trainlnie Birmingham Ref 62077,104.53,sumup trainlnie birmingham ref,4.658995272682999,6,7,0.0,transport,other,0.5500854583627355
+TECO REF 66355,38.7,teco ref,3.681351187693145,3,6,1.0,food,shopping,0.8781241180303462
+AMAZON LEEDS,85.78,amazon leeds,4.463376180370204,4,3,0.0,shopping,education,0.9395060622704157
+payment coursrea london,59.52,payment coursrea london,4.102973888920155,1,4,0.0,education,health,0.4426508996358779
+Primrak Glasgow,15.9,primrak glasgow,2.8273136219290276,6,3,0.0,shopping,food,0.4338099858562969
+sumup nados london,32.93,sumup nados london,3.5242995787961386,1,5,0.0,food,health,0.7948103664727633
+Visa Amazon,71.18,visa amazon,4.279162999214643,2,1,1.0,education,shopping,0.8622828139015618
+Tesoc,59.67,tesoc,4.105449341954206,1,10,0.0,food,shopping,0.9957463817791015
+Amzn Mktp Ref 33832,57.8,amzn mktp ref,4.074141854904581,1,2,2.0,shopping,education,0.8129012211433586
+Tesco,67.6,tesco,4.22829253473184,3,10,15.0,shopping,food,0.6900263849099315
+Card Amazon Ref 21765,63.55,card amazon ref,4.167440117292651,2,5,2.0,shopping,education,0.8688737112242295
+AROGS LONDON,66.29,arogs london,4.209011637200227,3,6,0.0,shopping,health,0.38290579192396307
+amzn birmingham,111.45,amzn birmingham,4.722508678405324,0,7,1.0,shopping,education,0.7704229598121388
+debit ocursera ref 27919,24.69,debit ocursera ref,3.2461018111217923,2,7,0.0,education,food,0.6794742797853186
+AMAZON GLASGOW,66.07,amazon glasgow,4.205736850111646,2,1,0.0,shopping,education,0.6820619139981657
+Debit Arogs London,125.39,debit arogs london,4.8393723646590345,2,6,0.0,shopping,food,0.5757819890896608
+Payment Trainlnie Birmingham,73.22,payment trainlnie birmingham,4.307033655632451,0,9,0.0,transport,other,0.8342260944477174
+CARD TESCO REF 67119,76.05,card tesco ref,4.344454561766125,1,11,2.0,shopping,food,0.5444166751580495
+ICNEWORLD GLASGOW,27.68,icneworld glasgow,3.3562000157314196,1,5,0.0,entertainment,health,0.5496536599729837
+pos tesco,72.18,pos tesco,4.292922159591061,1,10,2.0,shopping,food,0.8928998213258017
+PAHRMACY MANCHESTER REF 99984,32.0,pahrmacy manchester ref,3.4965075614664802,5,8,0.0,health,food,0.5163396905087942
+AMZN MKTP,33.2,amzn mktp,3.5322256440685598,5,3,2.0,education,shopping,0.703337401058951
+TESCO REF 14920,36.22,tesco ref,3.616846251214105,5,5,8.0,shopping,food,0.8139052028569738
+Card Tesoc Ref 16892,13.44,card tesoc ref,2.67000213346468,1,1,0.0,food,shopping,0.8563307150060242
+amazon,29.28,amazon,3.410487428569248,6,6,9.0,shopping,education,0.5724262333909678
+Sumup Gerggs Glasgow,2.35,sumup gerggs glasgow,1.208960345836975,5,10,0.0,food,health,0.8361726174733576
+tesco ref 80154,15.75,tesco ref,2.8183982582710754,2,9,8.0,shopping,food,0.889685973652365
+Dliveroo Ref 86473,25.94,dliveroo ref,3.293612170982218,6,4,0.0,food,health,0.48741528398148204
+HSELL LEEDS,53.36,hsell leeds,3.995628589282943,3,6,0.0,transport,health,0.7057909779304139
+Visa Amazon Ref 61530,14.04,visa amazon ref,2.7107133185216936,6,5,0.0,shopping,education,0.5691438529444142

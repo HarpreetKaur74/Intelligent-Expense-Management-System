@@ -1,0 +1,884 @@
+date,description,amount,category
+2025-12-09,VISA NATIONAL RAIL REF 43548,83.71,transport
+2026-05-30,pos bt,29.1,utilities
+2026-01-19,BRITISH GAS LONDON,92.01,utilities
+2026-05-07,POS AMAON ORDER REF 67385,38.29,shopping
+2025-05-18,cineworld,23.88,entertainment
+2025-06-23,DLVORO REF 39851,14.83,food
+2026-06-25,card netflix ref 17838,14.64,entertainment
+2026-05-17,Tsco Grocery Ref 84686,24.0,food
+2026-03-11,MCDONALDS,13.09,food
+2025-09-08,CARD TRANSFER,278.2,other
+2026-03-23,RENT REF 38229,1092.49,rent
+2025-08-26,Sumup Deliveroo Ref 43763,30.19,food
+2025-06-21,AMAZON ORDER REF 66446,74.15,shopping
+2026-03-28,CARD BOOS,23.82,health
+2025-01-28,AMAZON ORDER,9.94,shopping
+2025-11-24,CARD GREGGS REF 19977,6.4,food
+2025-12-15,primark ref 70243,6.68,shopping
+2025-05-21,AROS REF 20864,56.31,shopping
+2025-01-26,TRANSFER,119.0,other
+2026-10-28,payment ikea,162.72,shopping
+2025-10-11,Nat Rail Manchester,115.28,transport
+2025-07-04,rent,1259.42,rent
+2025-01-16,boots,31.5,health
+2026-09-18,amazon order ref 73002,26.32,shopping
+2025-03-01,Tesoc Bristol Ref 56797,38.84,shopping
+2025-07-14,Nandos Leeds,27.67,food
+2025-04-14,STEAM,18.61,entertainment
+2026-07-12,amazon retail glasgow,21.96,shopping
+2026-08-10,Tesco Grocery,55.13,food
+2025-08-11,Visa Amzn Order Ref 10270,75.16,shopping
+2026-06-26,POS AMAZON RETAIL REF 98262,73.41,shopping
+2025-03-04,Nhs,68.82,health
+2025-01-01,deliveroo ref 40115,63.42,food
+2025-10-29,VISA TESCO GLASGOW,92.7,food
+2025-09-02,SPOTIFY,10.47,entertainment
+2026-02-01,PAYMENT ARGOS BIRMINGHAM REF 67119,56.28,shopping
+2026-02-28,Rent Birmingham Ref 67873,1078.27,rent
+2025-03-26,TESCO GROCERY,10.47,food
+2025-06-07,payment spotify bristol ref 51569,9.38,entertainment
+2026-01-05,NANDOS GLASGOW,25.01,food
+2025-02-10,specsavers ref 93972,55.41,health
+2026-04-13,lanldord,1184.91,rent
+2025-11-15,TRAINLINE LEEDS,19.75,transport
+2025-12-02,Amazon,107.22,shopping
+2026-08-01,VISA ASOS LEEDS REF 56194,77.92,shopping
+2026-09-28,Aldi Ref 76292,17.33,food
+2026-03-11,Debit Waterstones Ref 59863,10.08,education
+2025-02-25,POS CASH,51.52,other
+2026-03-30,shell,88.47,transport
+2025-03-29,sumup cash glasgow,80.03,other
+2026-05-17,debit boots leeds,14.38,health
+2025-03-27,debit etsco homeware birmingham ref 33663,17.9,shopping
+2026-10-08,Asos Ref 76946,88.84,shopping
+2025-05-28,atm leeds,147.19,other
+2025-03-06,tfl,3.67,transport
+2025-11-06,Tesco Grocery Bristol Ref 59216,68.26,food
+2025-01-10,tesoc express,17.47,food
+2026-07-19,Payment Steam London Ref 38531,49.2,entertainment
+2026-08-16,Starbucks Birmingham Ref 76169,8.83,food
+2026-05-04,PIRMARK,33.05,shopping
+2026-05-03,Tesco Grocery Bristol,43.17,food
+2026-03-03,debit atm,169.48,other
+2026-01-03,Edf Energy,135.53,utilities
+2025-10-20,atm,290.14,other
+2025-07-21,primark,44.29,shopping
+2025-02-03,PAYMENT BRIT GAS GLASGOW REF 90171,70.04,utilities
+2026-08-16,Ladnlord Leeds,1565.53,rent
+2026-05-03,VODAFONE REF 40231,15.79,utilities
+2026-09-28,Vodafoen,30.01,utilities
+2025-01-23,spotiy,10.05,entertainment
+2025-11-18,NANDOS REF 19162,15.1,food
+2025-09-30,POS MCDONALDS REF 69755,9.64,food
+2026-09-04,ARGOS GLASGOW,200.82,shopping
+2025-02-18,aros ref 82532,207.13,shopping
+2025-01-27,sainsbrys ref 62679,16.69,food
+2026-05-07,AMAZON,83.02,shopping
+2025-06-10,bt leeds ref 39187,67.93,utilities
+2025-04-05,waterstones london,34.91,education
+2025-01-19,Debit Sainsburys Ref 13967,49.85,food
+2025-01-21,POS ALDI REF 24503,19.68,food
+2025-09-08,sumup mcdonalds leeds,8.03,food
+2026-08-30,Nados Ref 84204,20.43,food
+2025-08-30,Argos Ref 51325,215.49,shopping
+2026-06-17,Sainsburys Ref 35668,58.06,food
+2025-09-18,Coursera,65.76,education
+2026-09-11,Steam,48.16,entertainment
+2025-05-11,VISA MCD REF 39119,11.08,food
+2026-05-31,LIDL,39.56,food
+2025-07-13,Visa Asda Ref 89226,124.55,food
+2025-10-31,ASOS REF 89783,73.85,shopping
+2026-08-06,VISA CASH REF 90751,69.0,other
+2026-10-16,BT BRISTOL,62.46,utilities
+2025-02-22,pos ikea,117.03,shopping
+2026-09-16,TRAINLINE GLASGOW,41.91,transport
+2025-11-25,Ikea Birmingham Ref 22321,80.9,shopping
+2025-04-20,STEAM REF 56018,5.07,entertainment
+2025-12-20,tsco grocery ref 80796,49.79,food
+2025-05-17,Asos Ref 88798,30.89,shopping
+2025-12-18,EDF ENERGY BRISTOL,143.89,utilities
+2025-12-12,CARD TICKETMASTER REF 48906,55.8,entertainment
+2025-01-14,Amazon Kindle Ref 69790,25.72,education
+2025-12-25,netflix birmingham,14.62,entertainment
+2025-03-27,VISA RENT,1013.51,rent
+2025-09-20,RENT LONDON REF 67103,1459.94,rent
+2025-11-02,SHLEL REF 51033,63.85,transport
+2026-03-20,AMZN,60.18,shopping
+2026-10-23,debit tesco grocery ref 92689,72.33,food
+2025-02-09,Cousera,67.04,education
+2025-09-19,Payment Landlord Ref 81322,1348.02,rent
+2025-12-22,Sumup Tesco Ref 81640,5.24,food
+2025-01-28,Visa Primark,39.06,shopping
+2026-02-08,Ticketmaster Ref 12041,106.54,entertainment
+2026-08-24,TSCO CLOTHING,41.87,shopping
+2025-10-31,bp glasgow,82.15,transport
+2025-07-08,pos tesco express ref 69093,57.86,food
+2026-05-10,Sumup Tfl,7.08,transport
+2026-09-24,TFL GLASGOW REF 51505,4.5,transport
+2025-07-02,Pos Tecso Clothing,70.67,shopping
+2026-03-21,SHELL GLASGOW REF 63465,42.12,transport
+2026-09-17,Pos Ikea Ref 35874,99.23,shopping
+2025-06-30,Uber,10.64,transport
+2025-09-14,Visa Etsco Grocery Ref 35156,52.6,food
+2025-08-29,Card Argos Ref 13412,93.61,shopping
+2025-12-20,AROGS REF 32814,73.24,shopping
+2025-03-08,Spotify Ref 18684,12.06,entertainment
+2026-09-10,Debit Trainline,105.11,transport
+2026-04-19,card argos ref 40181,123.61,shopping
+2025-04-08,TESCO CLOTHING LONDON REF 71553,8.96,shopping
+2025-05-23,Card Asda London,6.97,food
+2026-07-05,Sumup Mcdonalds Ref 42822,6.67,food
+2025-05-03,spotify,13.95,entertainment
+2026-03-21,Pos Trainline,85.4,transport
+2026-03-14,TSECO HOMEWARE REF 31588,66.86,shopping
+2025-05-13,NANDOS,30.28,food
+2025-11-18,Card Greggs,3.46,food
+2026-05-18,sansburys ref 97451,20.35,food
+2025-04-14,ALDI REF 72176,55.71,food
+2026-06-22,Sumup Amazon Birmingham,43.93,shopping
+2026-05-12,Amazon Retail,18.34,shopping
+2026-03-24,payment tfl bristol ref 22494,2.63,transport
+2025-04-19,CARD TICKETMASTER LONDON REF 81397,32.93,entertainment
+2026-05-23,Netflix Ref 69866,10.36,entertainment
+2026-07-27,Pos Amazon Marketplace Leeds,91.75,shopping
+2025-03-06,TESCO EXPRESS,32.95,food
+2025-04-05,amazon marketplace london ref 11346,114.63,shopping
+2025-05-15,ASDA REF 60083,12.74,food
+2025-12-19,steam ref 73170,28.6,entertainment
+2025-02-23,Argos Ref 82863,92.82,shopping
+2026-10-15,national rail ref 79189,128.7,transport
+2025-08-19,Aldi Ref 84695,17.64,food
+2025-03-23,PSOTIFY LEEDS REF 72397,9.55,entertainment
+2026-10-19,spotfiy manchester ref 41114,15.11,entertainment
+2026-01-25,asda,50.71,food
+2025-09-11,DEBIT TESCO CLOTHING MANCHESTER,40.28,shopping
+2025-08-27,Visa Ikea Birmingham,108.62,shopping
+2026-07-17,uber,29.01,transport
+2026-01-11,bp ref 73648,83.24,transport
+2025-10-18,pos watertones,46.3,education
+2025-10-22,Asos,40.33,shopping
+2026-01-30,tfl leeds,8.25,transport
+2025-06-27,sumup argos ref 13311,44.65,shopping
+2025-09-04,PAYPAL,37.52,other
+2026-01-26,Debit Landlord London Ref 43688,1149.73,rent
+2026-05-01,NETFLIX REF 74884,11.97,entertainment
+2026-05-31,Card Agos Ref 94750,11.03,shopping
+2026-06-27,Vodfone,18.38,utilities
+2026-01-17,pos cursera ref 59835,36.51,education
+2025-03-18,TESCO CLOTHING,66.34,shopping
+2026-08-09,Cash,98.29,other
+2025-06-19,card tesco grocery,27.15,food
+2026-03-01,starbucks,4.52,food
+2025-12-07,Payment Ikea Ref 29234,172.19,shopping
+2025-03-18,POS ANNDOS MANCHESTER REF 36609,24.61,food
+2025-07-06,debit delieroo manchester,15.89,food
+2025-08-12,netflix ref 90501,17.07,entertainment
+2026-10-15,card tesco clothing,76.99,shopping
+2025-09-16,card pharmacy glasgow,24.32,health
+2026-09-11,DELIVEROO MANCHESTER REF 54172,30.4,food
+2026-04-25,netflix,8.43,entertainment
+2025-04-06,cineworld ref 97384,27.92,entertainment
+2026-04-19,Payment Ticketmster,72.79,entertainment
+2026-01-14,trainlnie,106.33,transport
+2026-05-24,Steam,45.31,entertainment
+2026-02-06,Tesco Express Ref 58592,34.06,food
+2026-07-16,VISA NTFLIX,32.35,entertainment
+2025-11-16,TESCO CLOTHING,36.54,shopping
+2025-06-04,ATM LEEDS,108.14,other
+2025-05-11,payment coursera,71.25,education
+2025-05-06,Transfer,196.79,other
+2025-08-22,DEBIT DLVROO,17.37,food
+2026-03-29,Nhs Ref 76288,58.2,health
+2026-01-09,Primark,18.75,shopping
+2026-09-03,Card Mcdonlds Birmingham,8.85,food
+2026-05-02,STEAM,40.0,entertainment
+2026-05-22,Primark,22.08,shopping
+2026-05-13,landlord,1273.86,rent
+2025-05-13,TSECO GROCERY,49.55,food
+2025-03-19,trainline ref 78743,85.86,transport
+2026-03-27,Nandos,35.51,food
+2025-12-16,tesco grocery,28.84,food
+2026-09-01,Card Landlord Ref 31515,1138.9,rent
+2026-09-16,GREGGS,13.46,food
+2025-10-28,Tesco Clothing,41.82,shopping
+2025-12-26,Nndos,45.24,food
+2025-04-03,SUMUP NETFLIX REF 34813,19.36,entertainment
+2026-04-12,TRANSFER,242.11,other
+2026-04-17,PAYMENT EDF ENERGY BIRMINGHAM REF 67243,42.01,utilities
+2026-07-26,CARD SPECSAVERS,73.01,health
+2026-04-05,Teso Grocery Glasgow Ref 55001,54.03,food
+2025-07-30,CARD IKEA REF 42711,107.92,shopping
+2025-12-19,AMZN MARKETPLACE,52.5,shopping
+2025-07-03,NANDOS REF 59651,28.9,food
+2026-05-30,tesco express,7.98,food
+2026-03-19,ALDI,30.58,food
+2025-01-22,TRAINLINE,89.32,transport
+2025-01-04,Debit Bt,44.85,utilities
+2025-06-03,trasnfer,206.82,other
+2025-06-28,sumup asda,54.19,food
+2026-06-29,thames wtr,127.3,utilities
+2025-06-04,landlord,1583.04,rent
+2025-11-22,Card Amazon Retail,101.51,shopping
+2025-11-01,Trainline Ref 48927,94.41,transport
+2026-04-10,vodafone,14.73,utilities
+2026-05-21,nandos leeds ref 22423,23.21,food
+2025-09-11,Steam,48.06,entertainment
+2026-05-10,shell,38.72,transport
+2025-07-06,NETFLIX REF 15061,10.75,entertainment
+2026-05-15,Pos Thames Water,43.13,utilities
+2026-06-14,visa steam,11.37,entertainment
+2025-02-24,sumup vodafone bristol ref 39264,43.54,utilities
+2025-04-03,tesco grocery london,47.37,food
+2025-03-27,Tfl,9.19,transport
+2025-01-31,Tesco Express Ref 80533,57.08,food
+2025-08-12,payment amzn order ref 69890,14.68,shopping
+2025-07-19,landlord,1521.98,rent
+2025-12-15,POS ATM,20.75,other
+2025-10-04,sumup tesco grocery,20.88,food
+2026-02-02,edf energy bristol ref 54955,106.06,utilities
+2026-08-12,rent ref 62098,1044.12,rent
+2026-10-01,SUMUP NANDOS REF 72707,32.04,food
+2026-07-16,Pos Starbucks Leeds,7.4,food
+2025-12-20,Aldi Ref 74606,38.96,food
+2026-05-01,Starbucks Leeds,7.48,food
+2026-02-14,tesco clothing ref 23607,29.46,shopping
+2025-12-22,Debit Landlrd,1162.84,rent
+2026-07-03,Tesco Grocery Glasgow Ref 94210,62.03,food
+2025-12-15,debit uber ref 10625,25.48,transport
+2025-02-23,BOOTS BIRMINGHAM,27.09,health
+2025-06-15,rent ref 90151,783.72,rent
+2026-08-02,ASOS,88.03,shopping
+2025-10-11,NANDOS,15.88,food
+2025-05-29,BRITISH GAS,256.93,utilities
+2026-04-02,Debit Deliveroo,29.19,food
+2026-09-30,Pos Bt London Ref 12754,33.4,utilities
+2025-02-06,Tesco,65.34,shopping
+2025-02-23,DEBIT AMAOZN MARKETPLACE REF 88782,92.01,shopping
+2025-09-07,AMZN MKTP,8.07,shopping
+2026-10-03,DEBIT NETFLIX REF 29569,14.17,entertainment
+2025-12-02,Nhs,12.53,health
+2025-02-05,debit nat rail glasgow,33.66,transport
+2026-07-01,PAYPAL REF 84382,24.88,other
+2025-03-07,Tesco Clothing Birmingham Ref 11993,61.55,shopping
+2025-07-12,TESCO GROCERY REF 54881,46.46,food
+2025-11-14,primark ref 64751,31.66,shopping
+2025-09-02,amazon marketplace,59.69,shopping
+2026-04-17,TFL,10.31,transport
+2025-06-12,spoitfy ref 67087,11.8,entertainment
+2025-01-03,Bp Ref 65224,76.31,transport
+2025-08-18,spoitfy ref 19285,13.21,entertainment
+2026-07-27,pos dlvroo,14.32,food
+2025-07-17,sumup deliveroo leeds ref 39192,17.48,food
+2025-07-27,netflix birmingham,6.27,entertainment
+2026-06-20,Pos Trainline,40.58,transport
+2026-10-17,payment shell manchester ref 13436,58.82,transport
+2026-03-19,Tesco Homeware,64.39,shopping
+2026-06-02,Visa Teso Express,8.66,food
+2026-08-01,DEBIT ASOS BIRMINGHAM REF 23543,87.78,shopping
+2025-05-14,mcdonalds ref 59515,10.38,food
+2025-04-18,SUMUP RENT REF 58886,898.8,rent
+2025-05-31,VODAFONE,21.75,utilities
+2025-08-06,sainsburys ref 63303,29.53,food
+2026-06-04,card aldi ref 16919,26.42,food
+2025-03-19,VISA AMAZON MARKETPLACE,41.46,shopping
+2025-05-29,Aamzon,26.11,education
+2026-08-17,NANDOS MANCHESTER,45.21,food
+2025-06-04,Debit Thames Water,65.41,utilities
+2025-03-12,Payment Rent,1304.53,rent
+2025-09-14,payment tesco,46.84,food
+2026-05-30,amazon marketplace,65.17,shopping
+2025-06-04,Amazon Ref 46669,14.64,shopping
+2025-11-15,AAMZON MARKETPLACE LONDON,109.99,shopping
+2025-05-03,Pos Uber,16.61,transport
+2026-07-27,Pos Tesco Grocery,55.17,food
+2026-10-26,AMZN MKTP REF 13416,103.15,shopping
+2025-02-23,Lidl Leeds,36.3,food
+2026-01-08,debit tfl,10.54,transport
+2025-04-16,primark bristol,9.83,shopping
+2026-09-27,Pos Coursera Bristol,60.42,education
+2025-02-05,visa rent leeds,1321.08,rent
+2026-09-29,visa deliveoo manchester ref 69119,34.09,food
+2026-07-04,thames water ref 61947,63.83,utilities
+2025-07-16,pos lidl ref 76114,9.98,food
+2025-02-15,debit lidl london ref 94952,45.3,food
+2026-06-01,Visa Primark,27.54,shopping
+2025-10-25,visa uber ref 91401,25.55,transport
+2026-04-20,Payment Tesco Grocery Ref 79904,50.87,food
+2026-04-20,Specsavers,148.93,health
+2025-06-30,card amzaon order ref 96523,15.52,shopping
+2025-09-09,AMZN MKTP ORDER,24.31,shopping
+2025-04-13,debit boots london,6.89,health
+2026-03-04,sumup amazon ebook,86.44,education
+2025-04-18,Tesco Express,20.28,food
+2025-06-03,TESCO CLOTHING LONDON,71.01,shopping
+2026-07-08,Card Trainline Ref 94431,155.26,transport
+2025-09-20,sumup rent,1998.93,rent
+2026-03-10,Tseco Grocery Bristol Ref 74299,33.77,food
+2025-04-26,Uber,26.46,transport
+2025-10-06,Card Landlord,709.19,rent
+2025-11-17,sumup teso clothing leeds ref 49930,61.29,shopping
+2025-02-05,AMAZON RETAIL,32.73,shopping
+2026-07-15,Payment Steam,69.01,entertainment
+2025-05-03,PAYMENT SEAM,51.12,entertainment
+2026-05-28,Debit Ikea,67.6,shopping
+2025-11-01,UBER,13.08,transport
+2025-09-23,ATM,166.29,other
+2026-07-15,National Rail Ref 27743,39.62,transport
+2026-02-23,RENT,1359.15,rent
+2025-08-07,DEBIT LANDLORD,811.92,rent
+2026-04-27,card amzn mktp marketplace ref 69650,30.95,shopping
+2026-07-07,NETFLIX,11.64,entertainment
+2026-09-13,PRIMARK LEEDS,29.66,shopping
+2026-01-07,Cineworld,11.01,entertainment
+2025-09-20,vodafone,24.4,utilities
+2026-08-29,Ikea Ref 50521,174.06,shopping
+2025-06-28,Payment Uber,12.66,transport
+2026-10-09,Card Netflix Leeds,21.53,entertainment
+2026-08-14,Vodafone,18.47,utilities
+2026-09-21,Priamrk Ref 35072,23.34,shopping
+2025-08-13,edf energy ref 65438,66.12,utilities
+2025-06-25,vodafone,16.92,utilities
+2026-10-11,STEAM LONDON,25.79,entertainment
+2026-06-01,VISA TFL REF 29562,3.64,transport
+2026-01-25,tfl manchester,2.1,transport
+2026-06-27,Sumup Dlvroo Ref 75234,34.86,food
+2026-05-10,starbucks,4.78,food
+2025-10-01,Couresra,69.89,education
+2026-08-27,visa netflix bristol ref 57390,16.7,entertainment
+2025-11-18,sumup tfl,2.44,transport
+2025-02-12,national rail,94.53,transport
+2025-08-13,Sumup National Rail Ref 11598,17.5,transport
+2025-12-04,payment vodafone,38.96,utilities
+2026-08-15,Coursera Ref 77352,65.49,education
+2025-11-23,Gregsg,5.73,food
+2026-03-14,CASH BRISTOL REF 74808,71.26,other
+2025-06-28,debit tesco clothing,40.01,shopping
+2026-05-05,Cash,60.89,other
+2026-07-16,ALDI REF 11412,9.79,food
+2025-08-24,pos amazon retail,14.56,shopping
+2025-06-13,card vodafone bristol,30.24,utilities
+2026-06-01,ikea birmingham,145.16,shopping
+2025-03-10,payment tfl manchester,11.81,transport
+2025-06-02,deliveroo bristol,33.48,food
+2025-11-24,SEHLL GLASGOW,85.63,transport
+2026-06-16,BOOTS REF 31824,13.69,health
+2026-01-11,DEBIT LNADLORD,1399.39,rent
+2026-07-19,pos teso express ref 61354,15.55,food
+2026-05-24,Debit National Rail London Ref 57435,64.78,transport
+2025-02-07,Landlord,1156.34,rent
+2026-05-22,BP LEEDS REF 50615,46.66,transport
+2026-02-10,Boots Bristol Ref 43679,26.82,health
+2025-02-21,netflix,12.73,entertainment
+2026-09-13,Payment Steam London,40.94,entertainment
+2026-07-09,argos,13.25,shopping
+2026-07-17,sumup tesco grocery,66.6,food
+2025-11-18,TRANSFER REF 35302,199.97,other
+2025-09-28,Card Tktmaster,66.35,entertainment
+2025-10-22,asda birmingham,43.35,food
+2026-09-17,VISA EDF,45.2,utilities
+2025-05-24,STRABUCKS GLASGOW REF 60765,2.48,food
+2025-05-28,CINEWORLD BIRMINGHAM REF 97749,9.57,entertainment
+2025-07-01,PHARMACY,24.6,health
+2026-09-04,edf energy ref 90989,229.17,utilities
+2026-02-03,card deliveroo bristol ref 60573,37.54,food
+2025-08-22,DEBIT LANDLORD BIRMINGHAM,1010.8,rent
+2025-11-09,Payment Cash Ref 64995,27.63,other
+2026-06-13,Visa Aldi London Ref 15610,12.63,food
+2026-05-17,BT,31.39,utilities
+2025-05-06,SUMUP PRIMARK MANCHESTER,45.14,shopping
+2025-08-14,Amazon Retail Leeds,35.74,shopping
+2026-03-05,tesco express,61.53,food
+2025-09-21,payment tfl glasgow,11.2,transport
+2025-09-16,card steam,38.66,entertainment
+2026-05-11,AMZN MKTP RETAIL REF 38340,24.87,shopping
+2026-02-01,boots london ref 69653,5.82,health
+2026-01-07,PAYMENT ALDI,19.12,food
+2025-12-29,Sbx Ref 84528,5.09,food
+2026-07-03,Ticketmaster Glasgow,117.45,entertainment
+2025-09-14,Sumup Starbucks Ref 45259,3.63,food
+2026-04-10,BP,46.11,transport
+2025-08-28,VISA UBER REF 13727,10.13,transport
+2026-03-09,Landlord Leeds,1486.82,rent
+2025-12-03,TICKETMASTER,82.95,entertainment
+2026-03-18,amazon textbook ref 42297,18.19,education
+2026-10-17,RENT REF 43934,968.92,rent
+2025-11-06,Sainsburys Leeds,59.83,food
+2025-09-21,TICKETMASTER REF 53351,23.0,entertainment
+2025-09-14,tesoc grocery ref 72107,45.89,food
+2026-04-13,landlord london,1667.33,rent
+2025-09-25,AMAZON,23.94,shopping
+2026-03-29,atm london,168.15,other
+2025-12-23,PAYMENT RPIMARK REF 61817,52.08,shopping
+2026-09-05,WATERSTONES REF 94703,19.61,education
+2025-12-08,ASDA,48.11,food
+2025-03-10,Debit Atm Glasgow,171.96,other
+2026-10-23,rent,875.07,rent
+2025-05-01,Mcdonalds Ref 81146,5.05,food
+2026-05-08,uber leeds,27.02,transport
+2025-03-11,nandos manchester ref 46103,33.65,food
+2025-09-29,TESCO GROCERY,47.8,food
+2026-10-22,steam,54.6,entertainment
+2026-05-18,debit amazon retail,57.3,shopping
+2026-08-19,Shel Manchester Ref 38011,73.86,transport
+2025-09-23,Payment Nat Rail Birmingham Ref 83730,66.81,transport
+2025-05-17,TESCO GROCERY,9.34,food
+2025-01-04,AMZN RETAIL,64.35,shopping
+2025-01-02,Card Vodafoe Glasgow,54.32,utilities
+2026-01-18,specsavers,172.19,health
+2025-05-05,Payment Netflix,5.54,entertainment
+2026-03-17,british gas ref 72033,130.21,utilities
+2026-01-26,sainsbuys ref 99629,28.85,food
+2026-09-11,uber,29.72,transport
+2026-04-27,CARD EDF ENERGY,82.9,utilities
+2026-05-27,DEBIT TFL,4.52,transport
+2025-01-30,sumup uber ref 29988,31.42,transport
+2026-04-07,Amazon Leeds Ref 30549,89.15,education
+2026-01-19,debit national rail manchester,21.26,transport
+2026-06-17,Amzaon Ebook Glasgow,36.51,education
+2025-04-06,Card Ikea Ref 43887,155.16,shopping
+2026-02-04,DEBIT SAINSBURYS GLASGOW REF 18213,32.43,food
+2026-07-13,SUMUP IKEA,149.1,shopping
+2025-01-23,VISA LIDL,7.28,food
+2026-03-08,ASDA,19.07,food
+2025-04-22,pos bt,25.44,utilities
+2026-06-13,Sumup Amazon Textbook,62.16,education
+2025-07-07,tesco clothing london,42.88,shopping
+2025-11-23,NETFLIX REF 46754,9.26,entertainment
+2026-07-03,payment tesco clothing ref 86398,62.63,shopping
+2025-07-11,Edf Energy,89.96,utilities
+2025-04-14,PSOTIFY REF 95925,8.25,entertainment
+2025-11-07,Card Tfl,6.55,transport
+2026-09-07,PAYMENT STEAM,35.9,entertainment
+2025-05-19,Sainsburys,74.78,food
+2025-04-14,GREGGS,8.37,food
+2025-02-06,Trainline Glasgow,50.61,transport
+2025-05-05,Atm Leeds,182.33,other
+2026-10-25,Cash Ref 69294,97.48,other
+2025-06-23,Card Bp,40.67,transport
+2026-05-12,sumup tfl ref 55383,4.89,transport
+2025-07-07,card greggs london,9.73,food
+2025-12-02,Visa Ticketmaster Ref 66655,22.02,entertainment
+2026-09-16,NETFLIX REF 87392,14.1,entertainment
+2026-05-13,Uber,17.7,transport
+2025-02-17,pos greggs,7.07,food
+2026-08-14,pos argos,97.69,shopping
+2025-05-11,lidl,26.93,food
+2026-08-21,AMAZON MARKETPLACE,21.79,shopping
+2025-02-17,edf energy manchester,71.14,utilities
+2026-02-07,bp,80.64,transport
+2025-03-21,amzn ebook leeds ref 50670,8.08,education
+2025-05-15,visa uber,18.95,transport
+2025-11-24,debit primark birmingham ref 83949,43.02,shopping
+2026-09-19,PRIMARK,8.56,shopping
+2026-08-28,Gregs Ref 71462,9.72,food
+2025-01-11,Delieroo,17.55,food
+2026-01-04,IKEA REF 42145,19.85,shopping
+2026-09-26,Card Starbucks Ref 61325,3.25,food
+2025-05-21,DEBIT BOTS MANCHESTER,12.3,health
+2025-05-11,WATERSTONES REF 12196,33.49,education
+2025-08-27,Rent,1357.87,rent
+2025-09-11,Primark,31.18,shopping
+2026-09-30,debit trasfer,27.82,other
+2026-06-15,Udemy,69.26,education
+2026-10-10,Debit Argos,16.82,shopping
+2025-12-17,NANDOS REF 19710,26.85,food
+2025-06-28,VISA ARGOS,32.76,shopping
+2026-01-24,primark glasgow,58.46,shopping
+2026-02-23,LIDL MANCHESTER REF 55156,12.19,food
+2025-04-16,GREGGS REF 50551,2.67,food
+2025-01-10,atm,188.1,other
+2026-09-29,Primak,59.52,shopping
+2025-10-22,visa amazon marketplace,41.87,shopping
+2026-04-30,Debit Teso Grocery Ref 82128,40.0,food
+2026-09-25,Card Amaozn Retail Birmingham,47.47,shopping
+2026-03-17,CARD DLVROO BRISTOL,17.37,food
+2025-06-01,SUMUP TRANILINE BIRMINGHAM,65.89,transport
+2026-04-19,SUMUP ARGOS REF 12399,57.21,shopping
+2025-05-18,Argos Ref 81205,41.04,shopping
+2025-12-07,British Gas London Ref 60036,112.83,utilities
+2025-04-28,sainbsurys bristol ref 26824,48.79,food
+2026-05-21,Pos Tfl Ref 46350,13.27,transport
+2025-10-06,vodafone,41.66,utilities
+2025-09-21,sumup tktmaster,114.4,entertainment
+2025-08-28,payment amzn mktp order ref 20647,82.8,shopping
+2025-11-05,primark,33.55,shopping
+2025-11-10,Ntflix Ref 96352,11.47,entertainment
+2026-02-05,payment sainsburys,22.64,food
+2025-05-31,SUMUP AMAZON ORDER LEEDS REF 69371,85.87,shopping
+2025-09-02,Tesoc Grocery Glasgow,10.21,food
+2026-08-06,Pos Rent Ref 97417,791.65,rent
+2026-06-19,pos tseco homeware,30.34,shopping
+2025-03-30,Debit Rent Bristol,1480.71,rent
+2026-01-14,Debit Edf Energy,123.1,utilities
+2026-02-18,SUMUP AMAZON TEXTBOOK,45.31,education
+2025-12-18,Cash Ref 45693,21.43,other
+2025-02-05,DELIVEROO LONDON REF 33972,17.41,food
+2025-12-19,pos amazon ref 91354,12.1,education
+2026-06-13,Pos Rent Ref 33408,1152.89,rent
+2025-07-09,TESCO GROCERY LONDON,44.47,food
+2025-02-15,Payment Steam Glasgow Ref 13240,46.83,entertainment
+2025-11-29,TESCO GROCERY LONDON,9.42,food
+2025-05-29,Payment Bp London Ref 34565,76.67,transport
+2026-09-07,BT REF 46592,55.84,utilities
+2025-10-04,CARD NETFLIX,13.39,entertainment
+2026-10-21,AMZN TEXTBOOK,45.44,education
+2025-05-05,Sumup Lidl Birmingham,15.41,food
+2026-04-29,Debit Deliveroo Ref 14711,24.01,food
+2026-01-26,NANDOS REF 71163,17.08,food
+2026-02-06,ASDA LONDON REF 28120,74.39,food
+2026-05-07,Ikea,189.67,shopping
+2026-03-05,sumup nandos,47.45,food
+2025-04-18,PAYMENT SAINSBURYS BRISTOL,38.19,food
+2025-11-02,Asos,105.25,shopping
+2025-03-01,Thames Water Leeds,26.34,utilities
+2025-04-01,ikea manchester ref 11881,133.46,shopping
+2026-09-16,TSCO CLOTHING REF 89129,20.84,shopping
+2026-04-28,Pos Papal Glasgow Ref 48549,39.53,other
+2025-02-22,deliveroo,38.19,food
+2026-04-26,visa amazon order,63.91,shopping
+2025-05-23,Etsco Homeware,64.1,shopping
+2026-04-20,transfer birmingham,29.16,other
+2026-07-31,amzon ebook ref 44502,8.95,education
+2026-03-04,pos amazon,139.12,shopping
+2026-06-22,CARD AMAZON RETAIL,80.0,shopping
+2025-08-14,VISA ARGSO MANCHESTER,15.85,shopping
+2026-01-22,Thames Water London,21.09,utilities
+2025-06-06,Pos Maazon Retail Leeds,98.61,shopping
+2025-10-07,pos amzn marketplace,85.44,shopping
+2026-02-20,amzn mktp retail,37.39,shopping
+2025-05-21,TRANSFER,112.88,other
+2025-10-20,MCDONALDS,4.99,food
+2026-01-09,sumup tesco grocery manchester,88.03,food
+2026-09-20,Tesco Express,22.28,food
+2026-04-23,ALDI,3.68,food
+2025-07-09,Pos Ikea,18.96,shopping
+2025-04-22,CARD IKEA GLASGOW,75.48,shopping
+2026-02-13,Mcodnalds,4.15,food
+2026-01-04,landlord ref 59259,2370.26,rent
+2025-06-29,POS TESCO HOMEWARE BRISTOL REF 92954,74.3,shopping
+2026-01-14,TESCO HOMEWARE,86.33,shopping
+2026-05-03,amazon ref 86994,78.42,shopping
+2025-01-18,landlord manchester,1301.81,rent
+2025-08-12,debit amazon kindle birmingham ref 37162,39.17,education
+2025-09-16,TESCO GROCERY,21.57,food
+2026-07-13,card ticketmaster,39.89,entertainment
+2025-06-27,mcdonalds ref 66573,11.4,food
+2026-09-06,asda,25.28,food
+2026-07-26,Argos Manchester,203.86,shopping
+2026-01-15,Tesco Ref 84287,63.82,food
+2026-09-01,steam london ref 21207,44.83,entertainment
+2026-03-16,SUMUP EDF REF 85176,119.6,utilities
+2026-04-13,Ikea,96.25,shopping
+2026-06-27,SUMUP ASDA REF 45233,18.56,food
+2026-04-08,payment argos ref 28185,81.94,shopping
+2025-07-31,Visa Amazon Marketplace,98.58,shopping
+2025-07-19,BP,35.68,transport
+2025-12-10,Sumup Amzn Mktp Glasgow,8.27,shopping
+2025-11-04,CARD TICKETMASTER REF 69083,62.5,entertainment
+2025-07-11,TSCO CLOTHING REF 30389,63.09,shopping
+2025-08-08,Cash,62.17,other
+2025-10-12,NATIONAL RAIL REF 81597,75.34,transport
+2025-10-09,tesco express,152.03,food
+2025-11-25,debit edf energy ref 65171,99.39,utilities
+2025-09-10,Sainsburys London Ref 93438,55.83,food
+2026-04-10,pos ikea,331.26,shopping
+2026-09-03,debit trainline ref 14482,83.13,transport
+2025-07-29,Args,41.33,shopping
+2025-03-17,Cash,74.62,other
+2025-08-30,nhs,49.39,health
+2025-08-16,CARD AMAZON TEXTBOOK BRISTOL REF 75746,73.15,education
+2025-12-19,Card Ikea,133.41,shopping
+2025-12-06,CASH REF 32306,55.25,other
+2026-06-06,Paypal,7.53,other
+2026-01-06,TESCO HOMEWARE REF 73368,50.41,shopping
+2026-01-31,Card Rent Manchester,1163.5,rent
+2026-08-17,Payment Lidl Ref 10846,34.87,food
+2026-08-04,sumup amaozn retail ref 68410,73.13,shopping
+2026-02-07,card bp ref 51518,45.6,transport
+2025-10-27,sumup aldi birmingham ref 93555,24.51,food
+2026-10-11,STEAM,43.73,entertainment
+2025-11-19,visa greggs london,9.47,food
+2025-01-17,Visa Amzn Order,47.59,shopping
+2025-01-21,CARD SHEL,28.95,transport
+2026-08-25,amazon marketplace ref 16299,25.79,shopping
+2026-03-30,Nandos Ref 31231,20.23,food
+2025-03-12,Pos Amazon Marketplace Ref 43521,70.42,shopping
+2026-08-24,AAMZON MARKETPLACE,44.98,shopping
+2025-08-27,etsco homeware,53.61,shopping
+2026-01-04,amzn mktp marketplace,28.96,shopping
+2026-04-24,tesoc grocery ref 67593,11.31,food
+2025-06-21,pos edf energy,49.97,utilities
+2025-08-18,Rent Ref 14430,716.1,rent
+2026-04-08,Etsco Grocery,44.98,food
+2026-10-26,LANDLORD,1017.9,rent
+2026-01-17,Edf Energy Manchester Ref 32522,94.79,utilities
+2026-07-17,amzn mktp ebook,54.16,education
+2025-11-11,POS LANDLORD REF 92202,1448.5,rent
+2025-02-15,AMAZON MARKETPLACE,88.74,shopping
+2025-10-21,payment national rail ref 62062,82.47,transport
+2026-04-06,Sumup Transfer Ref 68189,140.77,other
+2026-09-16,NANDOS,68.7,food
+2025-07-13,SEAM,33.85,entertainment
+2026-06-07,Atm Ref 68853,145.55,other
+2026-07-28,VODAFONE,34.23,utilities
+2026-01-19,Visa Brit Gas,70.76,utilities
+2025-08-02,Netflix Birmingham Ref 26762,15.58,entertainment
+2025-12-16,Bp London,80.84,transport
+2025-10-17,visa rent london,843.97,rent
+2026-04-16,card tfl ref 86028,9.45,transport
+2026-04-16,MCD REF 66656,11.23,food
+2025-07-16,Sumup Asda Ref 37282,26.29,food
+2025-01-03,Rent Ref 94883,1205.77,rent
+2025-01-26,SPECASVERS REF 99586,130.6,health
+2026-07-27,BT REF 68028,45.97,utilities
+2026-09-12,Payment Ticketmaster,118.47,entertainment
+2026-09-19,Transfer Ref 50516,159.97,other
+2025-09-28,aldi ref 16280,47.76,food
+2025-03-28,POS SELL REF 50073,71.13,transport
+2026-08-11,TICKETAMSTER,42.07,entertainment
+2025-07-20,VISA SPOTIFY REF 48660,14.62,entertainment
+2025-01-29,CARD UBER MANCHESTER REF 19888,8.56,transport
+2025-04-07,AMZN MKTP ORDER REF 46513,34.65,shopping
+2025-08-28,TESCO HOMEWARE BRISTOL,63.8,shopping
+2026-05-21,Pharmacy,24.88,health
+2025-10-18,Aros,77.45,shopping
+2026-03-06,ticketmaster ref 34780,176.82,entertainment
+2026-03-06,Amazon Retail Glasgow Ref 18621,9.31,shopping
+2025-09-12,SHELL,77.11,transport
+2026-05-06,PAYPAL BIRMINGHAM,75.19,other
+2025-03-25,payment bt,43.84,utilities
+2025-07-04,UBER REF 79504,18.82,transport
+2026-09-12,Edf Energy,103.62,utilities
+2026-03-15,Sumup Asos,23.78,shopping
+2026-07-14,pos bp,71.25,transport
+2025-07-03,hsell,140.58,transport
+2025-09-07,Pos Aldi,37.13,food
+2025-04-30,deliveroo,37.29,food
+2025-08-09,Atm Manchester,81.78,other
+2025-06-05,Tesco Grocery Ref 81819,32.47,food
+2026-10-28,Tesco Grocery Ref 29356,94.52,food
+2026-06-18,SUMUP PAYPAL REF 25600,16.87,other
+2025-01-14,PAYMENT ARGOS REF 46351,89.71,shopping
+2026-02-14,sainsburys,69.83,food
+2025-05-17,BT REF 96045,34.14,utilities
+2026-06-09,tesco grocery london ref 70532,68.19,food
+2025-08-31,TESCO GROCERY,69.77,food
+2026-08-13,Visa Atm Ref 58039,99.36,other
+2025-07-24,mcdonalds ref 93578,8.89,food
+2025-01-21,POS TRAINLINE GLASGOW,39.41,transport
+2026-02-12,SUMUP PIRMARK REF 85393,26.65,shopping
+2025-11-22,Debit Mcdonals,11.15,food
+2025-05-01,amazon retail,31.14,shopping
+2026-09-24,Debit Bp Birmingham,86.05,transport
+2026-02-10,CARD AMZN ORDER,38.06,shopping
+2025-06-26,sumup tesco express,46.99,food
+2026-04-24,PAYMENT TECO GROCERY LEEDS,44.75,food
+2025-12-29,TESCO CLOTHING,59.24,shopping
+2026-02-03,SAINSBURYS REF 41617,43.29,food
+2026-05-02,sumup asda ref 89980,49.85,food
+2025-12-01,NATIONAL RAIL REF 13528,42.92,transport
+2025-08-01,Debit Netflix,14.26,entertainment
+2025-11-21,payment aldi manchester,8.44,food
+2025-01-24,asda,21.55,food
+2026-02-20,VISA TESCO GROCERY,32.36,food
+2026-05-04,CIEWORLD,29.85,entertainment
+2026-01-02,card trainline,25.7,transport
+2025-10-09,Cineworld Ref 63108,26.12,entertainment
+2025-06-04,aros,95.91,shopping
+2026-01-10,TESCO CLOTHING GLASGOW,43.39,shopping
+2026-06-07,AMAZON TEXTBOOK,18.07,education
+2026-08-21,LANDLODR REF 51965,1300.36,rent
+2025-07-07,Sumup Atm Ref 13031,91.9,other
+2026-08-14,DELIVEROO REF 31211,36.65,food
+2026-09-20,card sainsburys,75.57,food
+2026-06-11,Asda Ref 42272,30.4,food
+2025-10-27,Tesco Express Glasgow Ref 44446,45.41,food
+2025-09-17,lidl birmingham,9.02,food
+2026-03-01,Card Amzaon Textbook,57.37,education
+2025-04-28,POS AMAZON ORDER,83.68,shopping
+2025-03-05,tesco grocery ref 77203,67.2,food
+2026-08-24,nhs,66.86,health
+2026-01-17,rent,820.91,rent
+2025-05-25,Shell Manchester Ref 91122,29.51,transport
+2026-06-15,visa nandos manchester,27.63,food
+2026-07-24,Sumup Shell Glasgow Ref 98895,87.39,transport
+2026-03-24,ARGOS GLASGOW,84.5,shopping
+2026-07-02,agros birmingham ref 93861,107.77,shopping
+2026-06-28,TESCO REF 86239,56.48,food
+2025-09-14,payment rent,769.91,rent
+2025-05-31,ticketmaster ref 11587,43.66,entertainment
+2026-05-16,Card Lidl,3.06,food
+2025-10-14,ALDI REF 80204,9.3,food
+2025-02-25,bp,41.74,transport
+2025-10-20,LANDLORD REF 65234,1473.59,rent
+2026-03-18,POS IKEA,80.81,shopping
+2026-05-01,SAINSBURYS REF 19888,36.49,food
+2025-03-08,visa edf energy manchester ref 60043,59.0,utilities
+2026-06-28,pos rent london,1113.87,rent
+2025-05-19,Ikea Ref 53911,168.24,shopping
+2025-07-07,amazon marketplace,51.99,shopping
+2026-10-11,Visa Amazon Ref 40933,107.3,shopping
+2025-12-17,pharmacy,36.5,health
+2026-10-16,tecso grocery,36.51,food
+2026-06-04,EDF ENERGY,99.28,utilities
+2025-09-23,DELIVEROO,39.54,food
+2025-10-27,cash ref 41555,67.72,other
+2026-09-25,Specsavers,61.02,health
+2025-09-10,PAYPL REF 51010,30.17,other
+2026-10-21,card thames water leeds,46.02,utilities
+2026-04-24,Tesco Grocery,42.74,food
+2025-01-25,DELIVEROO,28.38,food
+2025-02-09,steam glasgow,6.11,entertainment
+2026-01-21,VISA CINEWORLD,12.98,entertainment
+2025-03-14,Amazn Retail Ref 82443,101.8,shopping
+2026-04-10,sumup primark glasgow ref 54403,12.58,shopping
+2025-09-04,asda,65.19,food
+2025-01-24,CARD THAMES WATER,22.69,utilities
+2025-09-04,tfl,11.96,transport
+2025-08-25,Pos Netflix Glasgow,9.67,entertainment
+2026-10-17,Visa Ticketmaster,79.82,entertainment
+2025-07-09,SUMUP EDF ENERGY,123.42,utilities
+2025-03-18,starbucks ref 68846,4.54,food
+2026-05-03,Lanldord,1550.25,rent
+2026-10-01,Debit Atm,56.09,other
+2025-08-29,British Gas London Ref 91099,215.44,utilities
+2026-04-20,asos manchester,12.62,shopping
+2026-09-26,UBER REF 21426,10.77,transport
+2025-02-28,Pypal Ref 99340,11.34,other
+2025-12-03,sumup national rail,87.23,transport
+2026-05-26,amzn mktp retail glasgow,80.78,shopping
+2026-09-22,Tfl,6.85,transport
+2025-12-08,LIDL LONDON REF 55487,8.67,food
+2025-12-15,Steam Birmingham,15.2,entertainment
+2026-03-05,pos sbx,9.35,food
+2025-11-02,Aldi,12.69,food
+2025-10-02,CINEWORDL REF 11344,29.35,entertainment
+2026-01-26,sumup greggs,5.03,food
+2026-10-02,SAINSBURYS MANCHESTER,72.17,food
+2025-03-27,landlord,569.34,rent
+2025-03-06,SUMUP TESCO HOMEWARE REF 24265,66.85,shopping
+2025-07-10,amzn mktp retail ref 23333,59.15,shopping
+2025-10-09,DEBIT AAMZON MARKETPLACE,82.19,shopping
+2025-07-10,Card Rent Ref 51986,1144.13,rent
+2025-01-07,Netflix,8.6,entertainment
+2026-03-01,NAT RAIL BIRMINGHAM,131.37,transport
+2026-06-22,AMAZON MARKETPLACE,64.97,shopping
+2026-04-08,AMAZON RETAIL BRISTOL REF 57846,49.18,shopping
+2025-04-02,payment waterstones,18.85,education
+2026-10-04,pos vodafone,29.74,utilities
+2026-08-21,primark birmingham ref 28973,27.42,shopping
+2025-09-07,AMZN RETAIL REF 33977,38.38,shopping
+2026-07-09,Bp,35.58,transport
+2026-05-19,payment tesco,60.9,shopping
+2026-01-04,ARGOS REF 42987,92.87,shopping
+2025-03-30,amzn marketplace ref 90672,33.23,shopping
+2026-08-08,Thames Water,65.08,utilities
+2025-06-20,Rent,1348.76,rent
+2025-01-18,Debit Paypal,68.28,other
+2025-06-07,Pos Rent Ref 30919,1123.32,rent
+2025-09-13,VISA UBER,7.27,transport
+2026-07-07,RENT,1060.1,rent
+2026-04-04,NATIONAL RAIL BRISTOL,139.03,transport
+2025-12-29,CARD STEAM LONDON REF 77024,23.65,entertainment
+2025-06-04,visa greggs,4.77,food
+2026-08-23,CARD NANDOS REF 27458,45.48,food
+2026-09-26,LANLDORD BIRMINGHAM REF 59787,1485.14,rent
+2026-03-15,Landlord Ref 75507,3285.42,rent
+2026-08-01,SUMUP GREGGS REF 17587,9.51,food
+2025-06-29,spotify ref 39632,7.3,entertainment
+2025-09-18,PAYMENT AMAZON KINDLE,45.37,education
+2025-01-13,Tesco Clothing,12.73,shopping
+2026-06-27,BP LEEDS,84.21,transport
+2026-05-08,visa tesco homeware glasgow,34.72,shopping
+2025-04-06,Pos Tesco Express,15.39,food
+2026-01-14,sumup spotify london,8.51,entertainment
+2025-03-15,debit tfl,3.46,transport
+2025-07-01,POS LIDL BRISTOL,30.98,food
+2025-04-09,visa british gas,52.13,utilities
+2025-04-18,visa tfl,6.84,transport
+2026-03-10,pos amzn order manchester ref 86184,87.97,shopping
+2026-05-22,SUMUP OVDAFONE REF 51463,43.93,utilities
+2026-10-16,SAINSBURYS,122.59,food
+2025-09-20,CARD AMZN MKTP ORDER BIRMINGHAM,173.99,shopping
+2025-09-12,shell,57.09,transport
+2026-01-22,ARGOS BRISTOL,92.33,shopping
+2025-10-26,pos ldvroo,30.53,food
+2026-06-21,Bp Ref 22508,38.5,transport
+2025-12-04,Brit Gas Ref 87545,122.09,utilities
+2026-05-16,BRIT GAS REF 20044,158.72,utilities
+2026-04-28,Primark,10.59,shopping
+2026-03-17,card nhs bristol,46.26,health
+2025-12-25,Pos Tesco Express London,9.11,food
+2025-03-18,Card Primakr,57.19,shopping
+2025-11-19,Amazno Order Ref 55276,18.78,shopping
+2025-12-31,DEBIT PRIMARK,29.88,shopping
+2025-08-17,Payment Ikea,38.65,shopping
+2025-09-19,bp,57.33,transport
+2025-10-14,amazon marketplace,26.12,shopping
+2026-05-07,asda ref 89761,18.57,food
+2025-09-18,VODFONE,14.61,utilities
+2025-07-10,TICKETMASTER REF 88583,74.85,entertainment
+2026-02-23,AMAZON,81.54,shopping
+2025-03-15,pos tesoc clothing,24.32,shopping
+2025-01-24,AMAZON ORDER,8.4,shopping
+2025-10-30,atm ref 62637,131.78,other
+2026-06-18,ARGOS,122.31,shopping
+2026-07-24,bp ref 35498,38.04,transport
+2026-07-08,primark,23.25,shopping
+2025-11-04,transfer birmingham ref 84493,126.26,other
+2026-03-04,udemy london,36.78,education
+2026-01-21,BP REF 44613,63.52,transport
+2025-09-04,OCURSERA REF 69101,86.82,education
+2025-05-30,Aldi,36.22,food
+2025-04-11,Ikea,155.82,shopping
+2025-11-14,Card Ticketmaster Ref 98404,74.03,entertainment
+2026-01-12,Visa Tesco Express Ref 57987,77.43,food
+2025-03-13,tesco homeware ref 82874,66.61,shopping
+2025-09-01,DEBIT SPECSAVRES,132.5,health
+2026-07-17,PAYMENT TESCO HOMEWARE,50.39,shopping
+2025-03-07,IKEA REF 35778,165.15,shopping
+2026-03-16,CNEWORLD MANCHESTER,14.14,entertainment
+2025-08-11,VISA ARGOS REF 54088,68.35,shopping
+2025-10-18,Landlord,1320.49,rent
+2025-11-29,Debit Sainsburys Bristol,68.9,food
+2025-05-16,Edf Energy Ref 75210,129.78,utilities
+2026-06-24,CARD TESCO,19.9,food
+2025-01-16,Netflix Bristol,10.5,entertainment
+2025-09-24,Greggs,6.86,food
+2026-09-11,greggs ref 85132,4.54,food
+2026-10-16,SUMUP AMAZON ORDER BRISTOL,94.05,shopping
+2026-05-10,ASOS REF 91805,15.56,shopping
+2025-03-01,PRIMARK,27.23,shopping
+2025-06-24,Landlord,2036.56,rent
+2026-08-24,mcdonalds birmingham ref 17419,11.55,food
+2026-10-01,TFL,4.87,transport
+2025-10-28,RENT GLASGOW,1522.29,rent
+2025-04-30,landlord,1131.58,rent
+2026-08-01,Amazn Ref 65650,13.24,education
+2025-04-24,Visa Amazon Textbook Ref 69583,8.97,education
+2026-05-02,tesco express,68.93,food
+2026-01-23,visa coursera ref 75145,31.26,education
+2026-01-05,card bp glasgow,71.73,transport
+2026-05-28,pos lidl,32.0,food
+2025-04-07,POS TESCO GROCERY,56.14,food
+2025-09-27,Pos Cineworld,26.12,entertainment
+2025-05-11,Amzon Retail Ref 66529,88.72,shopping
+2026-05-16,deiveroo,20.47,food
+2025-12-21,aldi,16.94,food
+2026-03-07,Asos London Ref 93862,65.87,shopping
+2026-05-26,sumup amazon marketplace ref 91174,57.51,shopping
+2025-04-04,Mcd,7.69,food
+2025-05-23,debit ikea,87.96,shopping
+2025-07-01,TESCO REF 46887,16.46,shopping
+2025-12-10,mcdonalds,11.15,food
+2025-04-21,TRAINLNE,70.98,transport
+2026-07-26,card primark ref 80433,50.94,shopping
+2026-01-18,Card Netflix Ref 73877,10.38,entertainment
+2025-06-25,Deliveroo Bristol Ref 80331,12.52,food
+2026-09-26,Vodafone Birmingham Ref 42870,25.72,utilities
+2025-01-04,Bt,54.73,utilities
+2026-07-29,thames wtr bristol,39.15,utilities
+2025-01-15,asda,17.08,food
+2026-10-19,Sumup Shell Manchester Ref 30713,104.08,transport
+2026-03-19,Cash Ref 22169,60.05,other

@@ -1,0 +1,31 @@
+{
+  "model_name": "logistic_regression",
+  "params": {
+    "clf__C": 50.0
+  },
+  "spec": {
+    "kind": "ml",
+    "name": "logistic_regression",
+    "params": {
+      "clf__C": 50.0
+    }
+  },
+  "metrics": {
+    "validation": {
+      "accuracy": 0.9728199320498301,
+      "precision_macro": 0.9455656528956958,
+      "recall_macro": 0.9601142833786316,
+      "f1_macro": 0.9522816723577073
+    },
+    "test": {
+      "accuracy": 0.9580973952434881,
+      "precision_macro": 0.9339444919192391,
+      "recall_macro": 0.9602265054201854,
+      "f1_macro": 0.9454840469533968
+    }
+  },
+  "date": "2026-11-11T16:30:05",
+  "training_rows": 4116,
+  "seed": 42,
+  "version": 3
+}

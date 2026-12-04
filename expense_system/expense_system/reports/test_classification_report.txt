@@ -1,0 +1,17 @@
+Model: logistic_regression (v9)
+
+               precision    recall  f1-score   support
+
+    education       0.78      0.84      0.81        37
+entertainment       0.99      0.99      0.99        90
+         food       0.96      0.96      0.96       225
+       health       0.76      0.96      0.85        26
+        other       0.96      1.00      0.98        51
+         rent       1.00      1.00      1.00        59
+     shopping       0.97      0.92      0.94       216
+    transport       1.00      0.97      0.99       109
+    utilities       1.00      1.00      1.00        70
+
+     accuracy                           0.96       883
+    macro avg       0.93      0.96      0.95       883
+ weighted avg       0.96      0.96      0.96       883
